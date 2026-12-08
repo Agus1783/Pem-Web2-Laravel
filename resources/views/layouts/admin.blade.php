@@ -455,6 +455,12 @@
                 </a>
               </li>
               <li class="nav-item">
+                <a href="{{ url('/menunav') }}" class="nav-link {{ request()->is('menunav*') ? 'active' : '' }}">
+                  <i class="nav-icon bi bi-list-ul"></i>
+                  <p>Menu Navigasi</p>
+                </a>
+              </li>
+              <li class="nav-item">
                 <a href="#" class="nav-link" onclick="event.preventDefault(); document.getElementById('logout-form-sidebar').submit();">
                   <i class="nav-icon bi bi-box-arrow-right"></i>
                   <p>Logout</p>

@@ -29,6 +29,14 @@ Route::middleware("auth")->group(function () {
     Route::get("/page1", [AdminController::class, "page1"])->name("page1");
     Route::get("/page2", [AdminController::class, "page2"])->name("page2");
 
+    // CRUD menu navigasi (tabel tbmenu) — Praktikum 7
+    Route::get('/menunav', [AdminController::class, 'menunav']);
+    Route::get('/menunav/tambah', [AdminController::class, 'menunav_tambah']);
+    Route::post('/menunav/tambah_simpan', [AdminController::class, 'menunav_tambah_simpan']);
+    Route::get('/menunav/edit', [AdminController::class, 'menunav_edit']);
+    Route::post('/menunav/edit_simpan', [AdminController::class, 'menunav_edit_simpan']);
+    Route::get('/menunav/hapus', [AdminController::class, 'menunav_hapus']);
+
     Route::get("/home", [BlogController::class, "index"]);
 
     Route::get("/post", function () {
