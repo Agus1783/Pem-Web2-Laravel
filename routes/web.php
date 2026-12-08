@@ -3,6 +3,7 @@
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\BlogController;
 use App\Http\Controllers\LoginController;
+use App\Http\Controllers\CobaController;
 use Illuminate\Support\Facades\Route;
 
 Route::get("/", function () {
@@ -37,6 +38,8 @@ Route::middleware("auth")->group(function () {
     Route::post('/menunav/edit_simpan', [AdminController::class, 'menunav_edit_simpan']);
     Route::get('/menunav/hapus', [AdminController::class, 'menunav_hapus']);
 
+    //Prak 8
+    Route::get('/laporan', [CobaController::class, 'laporan']);
     Route::get("/home", [BlogController::class, "index"]);
 
     Route::get("/post", function () {
