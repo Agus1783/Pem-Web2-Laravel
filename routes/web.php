@@ -4,6 +4,7 @@ use App\Http\Controllers\AdminController;
 use App\Http\Controllers\BlogController;
 use App\Http\Controllers\LoginController;
 use App\Http\Controllers\CobaController;
+use App\Http\Controllers\UasController;
 use Illuminate\Support\Facades\Route;
 
 Route::get("/", function () {
@@ -45,4 +46,11 @@ Route::middleware("auth")->group(function () {
     Route::get("/post", function () {
         return view("pages.post");
     });
+
+    Route::get('/uasnav', [UasController::class, 'uasnav']);
+    Route::get('/uasnav/tambah', [UasController::class, 'uasnav_tambah']);
+    Route::post('/uasnav/tambah_simpan', [UasController::class, 'uasnav_tambah_simpan']);
+    Route::get('/uasnav/edit', [UasController::class, 'uasnav_edit']);
+    Route::post('/uasnav/edit_simpan', [UasController::class, 'uasnav_edit_simpan']);
+    Route::get('/uasnav/hapus', [UasController::class, 'uasnav_hapus']);
 });
