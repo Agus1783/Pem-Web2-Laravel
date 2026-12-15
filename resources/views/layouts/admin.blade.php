@@ -5,7 +5,7 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <title>AdminLTE v4 | @yield('title', 'Dashboard')</title>
 
-    
+
 
     <!--begin::Accessibility Meta Tags-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
@@ -97,7 +97,7 @@
           </ul>
           <!--end::Start Navbar Links-->
 
-          
+
 
           <!--begin::End Navbar Links-->
           <ul class="navbar-nav ms-auto">
@@ -461,6 +461,12 @@
                 </a>
               </li>
               <li class="nav-item">
+                <a href="{{ url('/uasnav') }}" class="nav-link {{ request()->is('uasnav*') ? 'active' : '' }}">
+                  <i class="nav-icon bi bi-list-ul"></i>
+                  <p>Menu Subbidang</p>
+                </a>
+              </li>
+              <li class="nav-item">
                 <a href="#" class="nav-link" onclick="event.preventDefault(); document.getElementById('logout-form-sidebar').submit();">
                   <i class="nav-icon bi bi-box-arrow-right"></i>
                   <p>Logout</p>
@@ -472,7 +478,7 @@
             </ul>
             <!--end::Sidebar Menu-->
 
-            
+
         </div>
         <!--end::Sidebar Wrapper-->
       </aside>
