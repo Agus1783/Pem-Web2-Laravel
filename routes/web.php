@@ -47,10 +47,14 @@ Route::middleware("auth")->group(function () {
         return view("pages.post");
     });
 
+    // uas
     Route::get('/uasnav', [UasController::class, 'uasnav']);
     Route::get('/uasnav/tambah', [UasController::class, 'uasnav_tambah']);
     Route::post('/uasnav/tambah_simpan', [UasController::class, 'uasnav_tambah_simpan']);
     Route::get('/uasnav/edit', [UasController::class, 'uasnav_edit']);
     Route::post('/uasnav/edit_simpan', [UasController::class, 'uasnav_edit_simpan']);
     Route::get('/uasnav/hapus', [UasController::class, 'uasnav_hapus']);
+
+    // Tugas Individu T5: halaman admin gambar dari tabel tbpost
+    Route::get('/gambar', [AdminController::class, 'gambar'])->name('gambar');
 });

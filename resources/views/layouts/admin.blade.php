@@ -116,14 +116,14 @@
                 <a href="#" class="dropdown-item">
                   <!--begin::Message-->
                   <div class="d-flex">
-                    <div class="flex-shrink-0">
+                    <div class="shrink-0">
                       <img
                         src="{{ asset('assets/img/user1-128x128.jpg') }}"
                         alt=""
                         class="img-size-50 rounded-circle me-3"
                       />
                     </div>
-                    <div class="flex-grow-1">
+                    <div class="grow">
                       <p class="dropdown-item-title">
                         Brad Diesel
                         <span class="float-end fs-7 text-danger"
@@ -142,14 +142,14 @@
                 <a href="#" class="dropdown-item">
                   <!--begin::Message-->
                   <div class="d-flex">
-                    <div class="flex-shrink-0">
+                    <div class="shrink-0">
                       <img
                         src="{{ asset('assets/img/user8-128x128.jpg') }}"
                         alt=""
                         class="img-size-50 rounded-circle me-3"
                       />
                     </div>
-                    <div class="flex-grow-1">
+                    <div class="grow">
                       <p class="dropdown-item-title">
                         John Pierce
                         <span class="float-end fs-7 text-secondary">
@@ -168,14 +168,14 @@
                 <a href="#" class="dropdown-item">
                   <!--begin::Message-->
                   <div class="d-flex">
-                    <div class="flex-shrink-0">
+                    <div class="shrink-0">
                       <img
                         src="{{ asset('assets/img/user3-128x128.jpg') }}"
                         alt=""
                         class="img-size-50 rounded-circle me-3"
                       />
                     </div>
-                    <div class="flex-grow-1">
+                    <div class="grow">
                       <p class="dropdown-item-title">
                         Nora Silvester
                         <span class="float-end fs-7 text-warning">
@@ -464,6 +464,12 @@
                 <a href="{{ url('/uasnav') }}" class="nav-link {{ request()->is('uasnav*') ? 'active' : '' }}">
                   <i class="nav-icon bi bi-list-ul"></i>
                   <p>Menu Subbidang</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="{{ url('/gambar') }}" class="nav-link {{ request()->is('gambar*') ? 'active' : '' }}">
+                  <i class="nav-icon bi bi-image"></i>
+                  <p>Gambar Post</p>
                 </a>
               </li>
               <li class="nav-item">
